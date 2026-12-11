@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/JorisJonkers-dev/template-go-vue/compare/v0.1.2...v0.1.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update minor and patch dependencies ([#32](https://github.com/JorisJonkers-dev/template-go-vue/issues/32)) ([0c70f6d](https://github.com/JorisJonkers-dev/template-go-vue/commit/0c70f6da5a20b8b12eab6cf7142e5ac16e937130))
+
 ## [0.1.2](https://github.com/JorisJonkers-dev/template-go-vue/compare/v0.1.1...v0.1.2) (2026-11-12)
 
 
