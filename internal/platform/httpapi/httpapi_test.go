@@ -13,6 +13,7 @@ import (
 	"time"
 
 	"github.com/google/uuid"
+	ht "github.com/ogen-go/ogen/http"
 
 	"github.com/JorisJonkers-dev/template-go-vue/internal/notes/app"
 	"github.com/JorisJonkers-dev/template-go-vue/internal/notes/domain"
@@ -138,5 +139,12 @@ func TestAFailingStoreGetsA500ThatSaysNothingOfTheCause(t *testing.T) {
 				t.Fatalf("%s = %d %v, want a 500 without detail", req.method, got.code, got.body)
 			}
 		})
+	}
+}
+
+func TestAnErrorTheGeneratedServerAnswersItselfIsAProblem(t *testing.T) {
+	got := call(t, serve(t, &memory{err: ht.ErrNotImplemented}), http.MethodGet, "/api/v1/notes", "", true)
+	if got.code != http.StatusNotImplemented || got.header.Get("Content-Type") != "application/problem+json" {
+		t.Fatalf("GET = %d %v, want a 501 problem", got.code, got.header)
 	}
 }
