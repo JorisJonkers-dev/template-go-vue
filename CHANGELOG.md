@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.3](https://github.com/JorisJonkers-dev/template-go-vue/compare/v0.1.2...v0.1.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#33](https://github.com/JorisJonkers-dev/template-go-vue/issues/33)) ([92dc972](https://github.com/JorisJonkers-dev/template-go-vue/commit/92dc972a70f9ec6d7f62675021e9279429a2dd30))
+* **deps:** update minor and patch dependencies ([#32](https://github.com/JorisJonkers-dev/template-go-vue/issues/32)) ([0c70f6d](https://github.com/JorisJonkers-dev/template-go-vue/commit/0c70f6da5a20b8b12eab6cf7142e5ac16e937130))
+* **deps:** update minor and patch dependencies ([#55](https://github.com/JorisJonkers-dev/template-go-vue/issues/55)) ([39894d2](https://github.com/JorisJonkers-dev/template-go-vue/commit/39894d2af316e3a84517c84b331e59cd7cd2c3ff))
+
 ## [0.1.2](https://github.com/JorisJonkers-dev/template-go-vue/compare/v0.1.1...v0.1.2) (2026-11-12)
 
 
